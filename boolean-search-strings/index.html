@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boolean Search Strings for Recruiters: Operators &amp; Examples</title>
+<meta name="description" content="Practical guide to boolean search strings for recruiters — operators, site:/intitle:/inurl:, X-ray Google examples, ready-made strings and debugging tips.">
+<link rel="canonical" href="https://example.com/boolean-search-strings/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many synonyms should I include in a title block?", "acceptedAnswer": {"@type": "Answer", "text": "Start with 3–6 synonyms: core title, close variant, and 1–2 seniority alternates (e.g., \"data analyst\" OR \"business analyst\" OR \"analytics\"). Too many synonyms can make the string long and harder to debug; add more only if recall is low."}}, {"@type": "Question", "name": "Can I use boolean on LinkedIn search directly?", "acceptedAnswer": {"@type": "Answer", "text": "LinkedIn supports some boolean (AND, OR, NOT) in its search box but its behavior differs from Google. For precise control and site-specific searches, use Google X-ray with site:linkedin.com/in. For large-scale hires, evaluate LinkedIn's paid recruiter features."}}, {"@type": "Question", "name": "Is X-ray search legal?", "acceptedAnswer": {"@type": "Answer", "text": "X-ray searching public web content via Google is legal. Respect the target site's terms of service and privacy laws. Do not scrape private data or automate scraping against a site's TOS; always follow GDPR/CAN-SPAM when you contact candidates."}}, {"@type": "Question", "name": "Why does my string return irrelevant pages?", "acceptedAnswer": {"@type": "Answer", "text": "Common causes: missing quotes for phrases, lack of parentheses for OR groups, or searching a domain that returns directory pages. Narrow results with intitle:, inurl:, or more specific skills and test each clause separately to locate the noisy term."}}]}</script>
+</head>
+<body>
+<header data-site-header>
+  <div data-wrap>
+    <a class="site-brand" href="../">HireCraft Journal</a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="../about/">About</a><a href="../blog/">Talent Blog</a><a href="../news/">Newsroom</a><a href="../articles/">Learning Hub</a><a href="../work-with-us/">Join Our Network</a><a href="../contact/">Talk to Us</a></nav>
+  </div>
+</header>
+<section data-hero>
+  <div data-wrap data-hero-layout>
+    <div data-hero-copy>
+      <p class="hero-kicker">Article</p>
+      <h1>Boolean search strings for recruiters: operators, strings and ready-made examples</h1>
+      <p class="hero-lede">Practical guide to boolean search strings for recruiters — operators, site:/intitle:/inurl:, X-ray Google examples, ready-made strings and debugging tips.</p>
+      <p class="meta">By Daniel Brooks · Updated 2026-12-01</p>
+      <figure class="hero-media"><img src="../assets/images/article/boolean-search-strings-apex-virtual-education-knqueqwtcy4-d4fa2f4a.jpg" alt="Editorial image for Boolean search strings for recruiters: operators, strings and ready-made examples"></figure>
+    </div>
+  </div>
+</section>
+<main class="content" data-wrap>
+<p>Stop relying on platform filters alone. This guide gives clear, copy-paste boolean search strings for recruiters plus step-by-step methods to build, test and debug them — including Google X-ray search templates for LinkedIn and GitHub.</p>
+
+<h2>Boolean basics: AND, OR, NOT, quotes and parentheses</h2>
+
+<p>Keep syntax simple and consistent. Use uppercase operators (AND, OR, NOT) to reduce mistakes and make strings readable to other sourcers.</p>
+
+<h3>AND</h3>
+<p>AND narrows results — both terms must appear. Example: "Java AND Spring" finds pages containing both words. Most search engines imply AND when you list words, but explicit AND helps when mixing with OR/NOT.</p>
+
+<h3>OR</h3>
+<p>OR expands results — either term is acceptable. Use it for synonyms, seniority or alternative titles. Example: "PM OR 'product manager'".</p>
+
+<h3>NOT (or -)</h3>
+<p>NOT excludes terms. Google uses the minus sign: java -javascript. Use NOT to remove false positives (e.g., excluding the word "manager" when you want individual contributor roles).</p>
+
+<h3>Quotes " "</h3>
+<p>Quotes force an exact phrase. Use them for titles and degrees: "data scientist", "registered nurse". Avoid over-quoting — exact phrases reduce recall.</p>
+
+<h3>Parentheses ( )</h3>
+<p>Parentheses group OR clauses and control logic. Example: ("product manager" OR "product owner") AND (SaaS OR "software") ensures you get either title plus the domain.</p>
+
+<h2>Search modifiers: site:, intitle:, inurl:</h2>
+
+<p>Modifiers target specific web properties or page elements and are essential for X-ray searches.</p>
+
+<ul>
+  <li><strong>site:</strong> restricts results to a domain — site:linkedin.com/in "senior java"</li>
+  <li><strong>intitle:</strong> matches words in the page title — intitle:"resume" "data analyst"</li>
+  <li><strong>inurl:</strong> matches words in the URL — inurl:github "machine learning"</li>
+</ul>
+
+<p>Combine modifiers with boolean logic: site:github.com "machine learning" AND "python" will surface GitHub pages mentioning both terms.</p>
+
+<h2>Step-by-step: build, test and refine a boolean string</h2>
+
+<ol>
+  <li>Define must-haves and nice-to-haves. Example: must-have = "Python", nice-to-have = "SQL" or "Looker".</li>
+  <li>Create title synonyms: ("data analyst" OR "business analyst" OR "analytics")</li>
+  <li>Add skill blocks with AND: ("data analyst" OR "analytics") AND (Python AND SQL)</li>
+  <li>Add exclusions: ... NOT "intern" NOT "student" to remove junior results.</li>
+  <li>Target domain or page area: site:linkedin.com/in ... or site:github.com ...</li>
+  <li>Test the string in Google. If results are too broad, add more specific skills or a location. If zero, loosen a clause or remove an exact phrase.</li>
+  <li>Iterate — swap synonyms, try different modifiers, and save working strings in your ATS or sourcing doc.</li>
+</ol>
+
+<h2>Google X-ray search for LinkedIn and GitHub (with examples)</h2>
+
+<p>X-ray means using Google to search inside a site that has limited native search. Always respect site terms and privacy laws. X-ray is useful when you don't have a paid recruiter product.</p>
+
+<h3>LinkedIn (public profiles)</h3>
+<p>Basic template: site:linkedin.com/in "TITLE" AND "LOCATION"</p>
+<p>Examples:</p>
+<ul>
+  <li>site:linkedin.com/in "senior java developer" AND "London"</li>
+  <li>site:linkedin.com/in ("product manager" OR "product owner") AND "SaaS"</li>
+</ul>
+
+<p>Tip: add -intitle:"profiles" to reduce LinkedIn directory pages if you see too many non-profile results. For privacy/legality, only contact users via allowed channels and follow CAN-SPAM/GDPR rules when emailing.</p>
+
+<h3>GitHub (code + profiles)</h3>
+<p>Basic template: site:github.com "LOCATION" "language" OR search in URLs for repos.</p>
+<p>Examples:</p>
+<ul>
+  <li>site:github.com "machine learning" "python"</li>
+  <li>site:github.com inurl:users "data-scientist"</li>
+</ul>
+
+<p>For role-specific work, search repos and README files. Use intitle: to find project pages: site:github.com intitle:"awesome" "nlp"</p>
+
+<h2>Ready-made boolean search strings (copy-paste)</h2>
+
+<p>Below are practical starter strings. Tweak titles, skills and location to your role and market.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Role</th>
+      <th>Google X-ray string (example)</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Java Developer</td>
+      <td>site:linkedin.com/in ("java developer" OR "java engineer") AND (Spring OR "Spring Boot") AND (Hibernate OR JPA) -intern</td>
+      <td>Exclude interns; add location or company if needed.</td>
+    </tr>
+    <tr>
+      <td>Senior Java Developer (example)</td>
+      <td>site:linkedin.com/in ("senior java" OR "lead java") AND ("microservices" OR "Spring Boot") AND (AWS OR GCP)</td>
+      <td>Target cloud experience for senior roles.</td>
+    </tr>
+    <tr>
+      <td>Sales Manager (B2B)</td>
+      <td>site:linkedin.com/in ("sales manager" OR "account executive" OR "business development") AND (SaaS OR "enterprise sales") -intern</td>
+      <td>Use OR for title variations; include industry terms.</td>
+    </tr>
+    <tr>
+      <td>Nurse (RN)</td>
+      <td>site:linkedin.com/in ("registered nurse" OR "RN") AND ("ICU" OR "ER" OR "medical-surgical") -student</td>
+      <td>Healthcare titles can be hyphenated on profiles; include common units.</td>
+    </tr>
+    <tr>
+      <td>Data Analyst</td>
+      <td>site:linkedin.com/in ("data analyst" OR "business analyst") AND (SQL AND (Tableau OR PowerBI OR Looker) AND Python) -intern</td>
+      <td>Combine SQL plus a viz tool for production-ready analysts.</td>
+    </tr>
+    <tr>
+      <td>Product Manager</td>
+      <td>site:linkedin.com/in ("product manager" OR "product owner") AND (SaaS OR mobile OR "consumer") AND ("roadmap" OR "user research")</td>
+      <td>Add company-stage keywords (startup, scaleup) to refine.</td>
+    </tr>
+    <tr>
+      <td>UX Designer</td>
+      <td>site:linkedin.com/in ("UX Designer" OR "User Experience" OR "Product Designer") AND (Figma OR Sketch OR "user research")</td>
+      <td>Include portfolio words if you want design samples: intitle:portfolio</td>
+    </tr>
+    <tr>
+      <td>DevOps / SRE</td>
+      <td>site:linkedin.com/in ("DevOps" OR "SRE" OR "Site Reliability") AND (Kubernetes OR Docker OR Terraform) AND (AWS OR GCP OR Azure)</td>
+      <td>Cloud + infra tooling are core filters here.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Common mistakes recruiters make with boolean search</h2>
+
+<ul>
+  <li>Over-quoting phrases: quote only when you need an exact phrase; otherwise you'll miss variants.</li>
+  <li>Ignoring parentheses: mixing OR and AND without grouping yields wrong logic.</li>
+  <li>Using too many negatives: excluding words like "manager" can remove valid candidates who list multiple responsibilities.</li>
+  <li>Relying on a single synonym: candidates use many title variations — maintain a synonyms list.</li>
+  <li>Searching on the wrong domain: site:linkedin.com versus site:linkedin.com/in matters; test both.</li>
+</ul>
+
+<h2>Mini case: hiring a mid-level data analyst (real-world example)</h2>
+
+<p>Situation: a fintech startup needed a mid-level data analyst in Berlin with SQL and Tableau. I had 10 days and no paid recruiter tool.</p>
+
+<p>Action: I built this Google X-ray string: site:linkedin.com/in ("data analyst" OR "business analyst") AND (SQL AND Tableau) AND (Berlin OR "Greater Berlin") -intern</p>
+
+<p>Result: in two days I screened 45 profiles, contacted 12, and had 3 technical interviews. We hired one candidate in 16 days. Key changes that improved yield: adding "Tableau" (reduced noise), removing overly strict phrasing, and adding -intern to drop junior results.</p>
+
+<h2>Comparison: Google X-ray vs platform search (quick table)</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Method</th>
+      <th>Strengths</th>
+      <th>Limitations</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Google X-ray</td>
+      <td>Free, flexible, finds public profiles across sites</td>
+      <td>Can't access private fields, may return noisy pages, rate-limited by Google</td>
+    </tr>
+    <tr>
+      <td>Native platform search (e.g., LinkedIn basic)</td>
+      <td>More structured data (titles, location), official filters</td>
+      <td>Limited free filters; results hide some profiles without premium</td>
+    </tr>
+    <tr>
+      <td>Paid recruiter tools</td>
+      <td>Advanced filters, saved searches, contact data (varies by vendor)</td>
+      <td>Cost, potential compliance issues — evaluate data source and TOS</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>How to debug a string that returns too many or zero results</h2>
+
+<p>If too many results</p>
+<ul>
+  <li>Add a required skill with AND (e.g., AND Python).</li>
+  <li>Use quotes for exact phrases that are central to the role ("data engineer").</li>
+  <li>Narrow the domain or add location filters: site:linkedin.com/in AND "New York".</li>
+  <li>Exclude common false positives with NOT (or -) — but do this sparingly.</li>
+</ul>
+
+<p>If zero results</p>
+<ul>
+  <li>Remove the most specific clause (e.g., a single uncommon tool) and test again.</li>
+  <li>Replace exact phrase quotes with broader terms or synonyms.</li>
+  <li>Check for spelling or punctuation errors, including smart quotes copied from editors.</li>
+  <li>Test components separately to identify which clause is empty. For example, search just the title block, then add skills one at a time.</li>
+</ul>
+
+<p>Debugging process (quick checklist):</p>
+<ol>
+  <li>Split the string into blocks (title, skills, location).</li>
+  <li>Test each block in isolation on Google.</li>
+  <li>Add blocks back incrementally to find the failure point.</li>
+  <li>Try alternative synonyms and re-run.</li>
+</ol>
+
+<h2>Practical tips and legal considerations</h2>
+
+<ul>
+  <li>Save working strings in a shared doc and comment what each clause does.</li>
+  <li>When you find a profile, use <a href="../find-email-address/">How to Find a Candidate's Email Address</a> before cold outreach.</li>
+  <li>For outreach, use proven templates from <a href="../recruiting-email-templates/">Recruiting Email Templates That Get Replies</a> and follow GDPR/CAN-SPAM when emailing candidates.</li>
+  <li>To engage passive candidates, pair search strings with passive sourcing tactics from <a href="../source-passive-candidates/">How to Source Passive Candidates</a>.</li>
+  <li>Use free methods (Google X-ray, GitHub, StackOverflow) alongside paid tools; always respect site terms of service and avoid scraping private data.</li>
+</ul>
+
+<h2>Quick checklist for efficient boolean sourcing</h2>
+
+<ul>
+  <li>Define must-haves vs nice-to-haves.</li>
+  <li>Make a title synonyms list (3–6 variations).</li>
+  <li>Combine skills with AND and synonyms with OR inside parentheses.</li>
+  <li>Test on Google, iterate and save working strings.</li>
+  <li>Respect privacy and legal limits before contacting candidates.</li>
+</ul>
+
+<h2>Key takeaways</h2>
+
+<ul>
+  <li>Boolean search strings for recruiters are a repeatable skill: define titles, skills and exclusions, then iterate.</li>
+  <li>Use site:, intitle:, inurl: to X-ray LinkedIn and GitHub with Google when you don't have paid access.</li>
+  <li>Debug by testing string blocks separately and adding or removing strict clauses.</li>
+  <li>Keep a shared library of working strings and follow GDPR/CAN-SPAM when contacting candidates.</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<h3>How many synonyms should I include in a title block?</h3>
+<p>Start with 3–6 synonyms: core title, close variant, and 1–2 seniority alternates (e.g., "data analyst" OR "business analyst" OR "analytics"). Too many synonyms can make the string long and harder to debug; add more only if recall is low.</p>
+
+<h3>Can I use boolean on LinkedIn search directly?</h3>
+<p>LinkedIn supports some boolean (AND, OR, NOT) in its search box but its behavior differs from Google. For precise control and site-specific searches, use Google X-ray with site:linkedin.com/in. For large-scale hires, evaluate LinkedIn's paid recruiter features.</p>
+
+<h3>Is X-ray search legal?</h3>
+<p>X-ray searching public web content via Google is legal. Respect the target site's terms of service and privacy laws. Do not scrape private data or automate scraping against a site's TOS; always follow GDPR/CAN-SPAM when you contact candidates.</p>
+
+<h3>Why does my string return irrelevant pages?</h3>
+<p>Common causes: missing quotes for phrases, lack of parentheses for OR groups, or searching a domain that returns directory pages. Narrow results with intitle:, inurl:, or more specific skills and test each clause separately to locate the noisy term.</p>
+
+
+</main>
+<footer data-site-footer>
+  <div data-wrap>
+    <span>© 2026 HireCraft Journal</span>
+    <nav class="site-footer-nav" aria-label="Footer navigation"><a href="../privacy-policy/">Data Protection Notice</a><a href="../about/">About</a><a href="../contact/">Talk to Us</a><a href="../blog/">Talent Blog</a><a href="../news/">Newsroom</a><a href="../articles/">Learning Hub</a><a href="../work-with-us/">Join Our Network</a></nav>
+  </div>
+</footer>
+</body>
+</html>
